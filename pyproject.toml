@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vidplate"
+version = "0.4.0"
+description = "Official Python client for the VidPlate API: render video and image templates, edit video and receive webhooks."
+license = { text = "MIT" }
+keywords = ["vidplate", "video", "rendering", "video api", "templates", "video generation", "template rendering", "json to video", "image rendering api", "print pdf", "openapi", "webhooks", "api client"]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://vidplate.app/developers"
+Documentation = "https://vidplate.app/developers/docs"
+Changelog = "https://vidplate.app/developers/docs/changelog"
+"API reference" = "https://vidplate.app/developers/docs/reference"
+OpenAPI = "https://api.vidplate.app/v1/openapi.json"
+# Public repos under github.com/VidPlate (create them before the first PyPI upload).
+Source = "https://github.com/VidPlate/vidplate-python"
+Issues = "https://github.com/VidPlate/vidplate-python/issues"
+Examples = "https://github.com/VidPlate/python-quickstart"
+
+[tool.setuptools]
+packages = ["vidplate"]
+
+[tool.setuptools.package-data]
+vidplate = ["py.typed"]
